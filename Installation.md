@@ -15,10 +15,17 @@
 This may take some doing, as compatability broke in windows 10.
 At minimum this requires that you install the [libusb-win32 driver](https://sourceforge.net/projects/libusb-win32/), and download the latest windows release. Installing libusb can be done in several ways but I recommend https://zadig.akeo.ie/ which is by far the easiest way I have found to do this. This will require a system restart. 
 Everything contained in the dfu-programmer release should be copied to the scripts directory in this git checkout.
-12. Run the Downloads.bat file located in the scripts directory (requires powershell)
+12. Run the Downloads.bat file located in the scripts directory (requires powershell). This will prompt you for which board you have. If you are unable to identify which chip is used DO NOT FLASH ANYTHING USING THESE SCRIPTS. Alternatively provide your own firmwares and rename them arduino-serial.hex and arduino-midi.hex. 
+
+See: 
+
+https://github.com/ddiakopoulos/hiduino/tree/master/compiled_firmwares 
+
+https://github.com/arduino/ArduinoCore-avr/tree/master/firmwares/atmegaxxu2
+
 13. Bridge the two dfu pins labeled in step 5.
 14. Open device manager and look for an "Unknown Device" under universal serial bus devices, then "install" the libusb-win32 driver for that device.
-15. Run the install-midi.bat script in the scripts directory (This will make your arduino unable to connect via serial until the install-serial.bat script is run)
+15. THERE IS SOME RISK INVOLVED IN THIS STEP. I take no responsibility for bricked devices resulting from running these scripts, so run them AT YOUR OWN RISK. Run the install-midi.bat script in the scripts directory (This will make your arduino unable to connect via serial until the install-serial.bat script is run)
 16. DONE! Your Arduino should now be a class complaint midi device!
 
 
