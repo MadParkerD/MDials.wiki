@@ -1,5 +1,5 @@
 ### Windows:
-1. Install the Arduino IDE (Pay attention to where this installs, you will need to know later).
+1. Install the Arduino IDE.
 2. Download the Arduino midi library via the library manager. ![](https://raw.githubusercontent.com/FortySevenEffects/arduino_midi_library/master/res/library-manager.jpg) Image from https://github.com/FortySevenEffects/arduino_midi_library
 3. Navigate to your Arduino sketch folder (usually C:\Users\<windows username>\Documents\Arduino).
 4. Clone this repository https://github.com/MadParkerD/MDials.git
@@ -12,7 +12,7 @@
 9. Edit the sketch to correspond with your board/setup. For most people this means setting the number of potentiometers used.
 10. Upload the sketch
 11. Install dfu-programmer https://dfu-programmer.github.io/
-This may take some doing, as compatability broke in windows 10.
+This may take some doing, as compatibility broke in windows 10.
 At minimum this requires that you install the [libusb-win32 driver](https://sourceforge.net/projects/libusb-win32/), and download the latest windows release. Installing libusb can be done in several ways but I recommend https://zadig.akeo.ie/ which is by far the easiest way I have found to do this. This will require a system restart. 
 Everything contained in the dfu-programmer release should be copied to the scripts directory in this git checkout.
 12. Run the Downloads.bat file located in the scripts directory (requires powershell). This will prompt you for which board you have. If you are unable to identify which chip is used DO NOT FLASH ANYTHING USING THESE SCRIPTS. Alternatively provide your own firmwares and rename them arduino-serial.hex and arduino-midi.hex. 
